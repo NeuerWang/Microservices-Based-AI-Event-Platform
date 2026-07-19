@@ -1,0 +1,11 @@
+beautifulsoup4
+requests
+openai
+python-dotenv
+aiohttp
+playwright
+httpx
+python-dateutil
+pytest
+pytest-asyncio
+pytest-mock

@@ -1,0 +1,19 @@
+{
+    "build": {
+        "nixpacks": {
+            "phases": {
+                "setup": {
+                    "packages": [
+                        "python3"
+                    ]
+                },
+                "install": {
+                    "cmds": [
+                        "playwright install --with-deps",
+                        "pip install -r requirements.txt"
+                    ]
+                }
+            }
+        }
+    }
+}
